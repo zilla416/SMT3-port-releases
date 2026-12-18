@@ -1,6 +1,6 @@
-# SMT3 Vita port: test builds
+# SMT3 Vita port: Public builds
 
-Test builds of the PS Vita port of Shin Megami Tensei III: Nocturne (USA). The latest build is on the [Releases](../../releases) page.
+Builds of the PS Vita port of Shin Megami Tensei III: Nocturne (USA). The latest build is on the [Releases](../../releases) page.
 
 This repo holds the app (the VPK) and a small script, nothing from the game: no disc image, no saves, no movies. You make those yourself from your own disc, and they stay on your Vita in `ux0:data/smt3`.
 
@@ -40,8 +40,10 @@ The game makes its other folders (the memory card and so on) by itself the first
 
 The game's memory card is a folder in `ux0:data/smt3/cards`. For testing, the port adds one extra: in the field, hold a finger on the front touch screen for about a second and a save point opens.
 
+## Support development for the SMT Vita ports: https://ko-fi.com/zilla416  ❤️
+
 ## Reporting a problem
 
-- Say what happened and where in the game, and which build (the release name, for example `rp35`).
+- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (the release name, for example `rp50`).
 - Right after it happens, copy `ux0:data/smt3/log.txt` from the Vita and send it. The log is written while the game runs and is replaced at the next start.
-- If the game hangs at start: put an empty file named `log.sync` in `ux0:data/smt3`, start it again and send `log.txt`.
+- For speed: a photo with the on-screen counter (both lines) helps.
