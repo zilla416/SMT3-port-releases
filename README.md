@@ -34,16 +34,27 @@ The game makes its other folders (the memory card and so on) by itself the first
 1. Download the newest `smt3_*.vpk` from Releases.
 2. Install it with VitaShell, also over a build you have. Your `ux0:data/smt3` folder (your disc image, saves and the rest) is not touched.
 3. The game needs `libshacccg.suprx` extracted once on your Vita (the shader compiler vitaGL uses). If you play other vitaGL ports, you have it already. Guide: https://samilops2.gitbook.io/vita-troubleshooting-guide/shader-compiler/extract-libshacccg.suprx
+   If `disc.iso` is missing, damaged or of another game, the start screen says so and names the place it belongs.
    If the start screen says "The game cannot look inside ur0: on this Vita", turn on Settings > HENkaku Settings > Enable Unsafe Homebrew and start the game again.
+
+## The settings menu
+
+In the game, hold L + R and press Select. L and R switch tabs, Up and Down choose, X changes a setting, O closes. The line at the bottom says what a setting does. Your choices are kept in `ux0:data/smt3/port.cfg`.
+
+- GAMEPLAY: Random encounters, Music, Soft reset, Skip title intro.
+- SCREEN: FPS counter, Widescreen, Upscaling, Screenshot 4x, 2D layout, Motion blur.
+- DEBUG: test switches (for example Battle soon and Invincible party). They are all OFF at every start.
+
+The build's name stands at the top right of the menu, and in the second line of `ux0:data/smt3/log.txt`.
 
 ## Saving
 
-The game's memory card is a folder in `ux0:data/smt3/cards`. For testing, the port adds one extra: in the field, hold a finger on the front touch screen for about a second and a save point opens.
+The game's memory card is a folder in `ux0:data/smt3/cards`. Save at the game's own save points, as on the PS2.
 
 ## Support development for the SMT Vita ports: https://ko-fi.com/zilla416  ❤️
 
 ## Reporting a problem
 
-- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (the release name, for example `rp50`).
+- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (its name is at the top right of the settings menu, for example `rp53`).
 - Right after it happens, copy `ux0:data/smt3/log.txt` from the Vita and send it. The log is written while the game runs and is replaced at the next start.
 - For speed: a photo with the on-screen counter (both lines) helps.
