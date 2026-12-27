@@ -43,6 +43,8 @@ In the game, hold L + R and press Select. L and R switch tabs, Up and Down choos
 
 - GAMEPLAY: Random encounters, Music, Soft reset, Skip title intro.
 - SCREEN: FPS counter, Widescreen, Upscaling, Screenshot 4x, 2D layout, Motion blur.
+- QOL: Modern camera, Skip save spin, Early compendium.
+- CHEATS: Max money. It goes off when the game is closed; the money stays.
 - DEBUG: test switches (for example Battle soon and Invincible party). They are all OFF at every start.
 
 The build's name stands at the top right of the menu, and in the second line of `ux0:data/smt3/log.txt`.
@@ -55,6 +57,6 @@ The game's memory card is a folder in `ux0:data/smt3/cards`. Save at the game's 
 
 ## Reporting a problem
 
-- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (its name is at the top right of the settings menu, for example `rp53`).
+- In https://discord.gg/TGetAmNaHE #feedback say what happened and where in the game, and which build (its name is at the top right of the settings menu, for example `rp54`).
 - Right after it happens, copy `ux0:data/smt3/log.txt` from the Vita and send it. The log is written while the game runs and is replaced at the next start.
 - For speed: a photo with the on-screen counter (both lines) helps.
