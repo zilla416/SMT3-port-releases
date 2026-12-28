@@ -42,7 +42,7 @@ The game makes its other folders (the memory card and so on) by itself the first
 In the game, hold L + R and press Select. L and R switch tabs, Up and Down choose, X changes a setting, O closes. The line at the bottom says what a setting does. Your choices are kept in `ux0:data/smt3/port.cfg`.
 
 - GAMEPLAY: Random encounters, Music, Soft reset, Skip title intro.
-- SCREEN: FPS counter, Widescreen, Upscaling, Screenshot 4x, 2D layout, Motion blur.
+- SCREEN: FPS counter, Widescreen, Upscaling, Screenshot 4x, 2D layout, Motion blur, TV filter, Filter strength.
 - QOL: Modern camera, Skip save spin, Early compendium.
 - CHEATS: Max money. It goes off when the game is closed; the money stays.
 - DEBUG: test switches (for example Battle soon and Invincible party). They are all OFF at every start.
